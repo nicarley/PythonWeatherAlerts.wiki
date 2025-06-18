@@ -1,6 +1,6 @@
 # PyWeatherAlertGui - Weather Alert Monitor
 
-**Version:** 25.06.16
+**Version:** 25.06.18
 **Author:** Nicolas Farley
 **Project Page:** [PythonWeatherAlerts on GitHub](https://github.com/nicarley/PythonWeatherAlerts#pyweatheralertgui---weather-alert-monitor)
 
@@ -52,6 +52,7 @@ Located at the very top of the application, this bar provides at-a-glance inform
 *   **Repeater:** Displays the custom repeater announcement text (if set in Preferences).
 *   **Location:** Shows the currently monitored Location ID.
 *   **Interval:** Indicates the current weather check interval.
+*   **Web View Check Box:** Displays the current and potential website views.
 *   **Next Check:** A countdown timer showing when the next automatic check for alerts and forecasts will occur. It will show "(Paused)" if timed activities are disabled.
 *   **Time:** Displays the current system time.
 
